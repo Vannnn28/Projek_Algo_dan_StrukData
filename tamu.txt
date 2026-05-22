@@ -1,0 +1,15 @@
+1|Andi Pratama|VIP|Jakarta
+2|Budi Santoso|Reguler|Bandung
+3|Citra Lestari|VIP|Surabaya
+4|Deni Saputra|Reguler|Yogyakarta
+5|Eka Wulandari|VIP|Semarang
+6|Fajar Nugroho|Reguler|Malang
+7|Nita Permata|VIP|Medan
+8|Hadi Wijaya|Reguler|Makassar
+9|Intan Sari|VIP|Palembang
+10|Joko Susilo|Reguler|Solo
+11|Kartika Dewi|VIP|Denpasar
+12|Lukman Hakim|Reguler|Bogor
+13|Maya Anggraini|VIP|Tanggerang
+14|Nanda Putri|Reguler|Bekasi
+15|Oscar Maulana|VIP|Depok
